@@ -1,3 +1,5 @@
+Contains details of Sessions that have been completed.
+
 | Column            | DataType    | Keys        | Comments |
 |-------------------|-------------|-------------|----------|
 | PK_SessionId      | INTEGER     | PRIMARY KEY |          |
