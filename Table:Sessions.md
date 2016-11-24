@@ -13,7 +13,7 @@ Contains details of Sessions that have been completed.
 | TotalDistance     | INTEGER(4)  |             | Measured in mm        |
 | AverageStrokeRate | INTEGER(1)  |             | Double real value     |
 | AverageHeartRate  | INTEGER(1)  |             |                       |
-| AverageSpeed      | REAL        |             |                       |
+| AverageSpeed      | REAL        |             | Measured in cm/s      |
 | StoreCompleted    | INTEGER(1)  |             |                       |
 | ProfileAge        | INTEGER(1)  |             |                       |
 | ProfileHeight     | INTEGER(1)  |             |                       |
