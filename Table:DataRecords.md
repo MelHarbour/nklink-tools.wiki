@@ -4,7 +4,7 @@ Contains individual data points recorded during a session.
 |---------------------------|-------------|-------------|-------------------|
 | PK_DataRecordId           | INTEGER     | PRIMARY KEY |                   |
 | FK_IntervalId             | INTEGER     |             |                   |
-| Type                      | INTEGER(1)  |             |                   |
+| Type                      | INTEGER(1)  |             | 0 = Stroke; 7 = Start Position |
 | ElapsedTime               | INTEGER(4)  |             |                   |
 | Latitude                  | REAL        |             | Degrees           |
 | Longitude                 | REAL        |             | Degrees           |
