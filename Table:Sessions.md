@@ -19,3 +19,5 @@ Contains details of Sessions that have been completed.
 | ProfileHeight     | INTEGER(1)  |             |                       |
 | ProfileWeight     | INTEGER(2)  |             |                       |
 | TotalCalories     | INTEGER(4)  |             |                       |
+
+Stroke rate appears to be doubled when stored in order to allow them to store fractional values in an integer field.
