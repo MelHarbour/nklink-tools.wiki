@@ -8,7 +8,7 @@ Contains details of Sessions that have been completed.
 | SessionType       | INTEGER(1)  |             |                       |
 | SystemOfUnits     | INTEGER(1)  |             |                       |
 | SpeedInput        | INTEGER(1)  |             | 0 = GPS; 1 = Impellor |
-| StartTime         | INTEGER(8)  |             |                       |
+| StartTime         | INTEGER(8)  |             | [[DateTime format]]   |
 | TotalElapsedTime  | INTEGER(4)  |             | Measured in ms        |
 | TotalDistance     | INTEGER(4)  |             | Measured in mm        |
 | AverageStrokeRate | INTEGER(1)  |             | Double real value     |
